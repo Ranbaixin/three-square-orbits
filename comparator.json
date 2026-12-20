@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "TernaryTransfer.Short.short_denominator",
+    "TernaryTransfer.Short.exact_iff",
+    "TernaryTransfer.Short.move_factor",
+    "TernaryTransfer.Short.move_commute",
+    "TernaryTransfer.Short.prime_path_iff",
+    "TernaryTransfer.Short.fourth_root_cover",
+    "TernaryTransfer.Short.region_iff",
+    "TernaryTransfer.Short.orbit_iff",
+    "TernaryTransfer.Short.strict_cut_obstruction",
+    "TernaryTransfer.Short.axial_pair",
+    "TernaryTransfer.Short.sharp_at_prime",
+    "TernaryTransfer.Short.unbounded_sharp"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

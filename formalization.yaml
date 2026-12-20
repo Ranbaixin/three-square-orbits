@@ -1,0 +1,230 @@
+version: v0.4
+project:
+  name: Short prime paths on integral three-square spheres
+  description: >-
+    Every integral point of a positive three-square sphere can be reached from
+    a primitive seed by odd prime quaternion steps of product at most the radius,
+    with a common root parameter, an initial unit and a final signed permutation.
+    For squared radius R, the orbit under signed permutations and primes with fourth
+    power at most R needs at most one additional large prime step and a final signed
+    permutation. A short reduced denominator bound also holds for arbitrary seeds.
+    For every prime p congruent to one modulo four, the denominator bound and the
+    fourth-root cutoff are simultaneously sharp on the sphere of squared radius p to the fourth.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.NT
+  msc2020:
+  - 11E25
+  - 11R52
+sources:
+- title: Short prime paths with a common root parameter on integral three-square spheres
+  type: original-proof
+  relationship: other
+  location: README.md and Solution.lean
+  note: Standalone presentation of the project’s fixed-radius results. Earlier work on square divisors is separately identified. No claim of priority for classical quaternion methods.
+- title: OEIS A160324
+  type: web discussion
+  id: https://oeis.org/A160324
+  relationship: background
+  note: Motivating problem. The universality conjecture is outside this work.
+- title: Square divisors and nonnegative square–pentagonal–hexagonal representations
+  authors:
+  - Ranbaixin
+  type: other
+  id: https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000003&version=1
+  relationship: background
+  note: Earlier results with changing radius. These proofs address a fixed radius.
+- title: Some Connections Between the Arithmetic and the Geometry of Lipschitz Integers
+  authors:
+  - António Machiavelo
+  - Luís Roçadas
+  type: paper
+  id: https://arxiv.org/abs/1201.5817
+  location: Theorem 3.2
+  relationship: background
+  note: Classical prescribed-norm divisor theorem due to Gordon Pall.
+- title: Linnik's ergodic method and the distribution of integer points on spheres
+  authors:
+  - Jordan S. Ellenberg
+  - Philippe Michel
+  - Akshay Venkatesh
+  type: paper
+  id: https://arxiv.org/abs/1001.0897
+  location: Section 3
+  relationship: background
+  note: Class group actions for squarefree squared radii.
+status:
+  scope: Denominator bounds, root-preserving prime paths, the fourth-root orbit cover and its region tests, and simultaneous sharpness for infinitely many squared radii.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+  main_results:
+  - declaration: TernaryTransfer.Short.short_denominator
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    - Classical.choice
+    comparator_config: comparator.json
+  - declaration: TernaryTransfer.Short.exact_iff
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    - Classical.choice
+    comparator_config: comparator.json
+  - declaration: TernaryTransfer.Short.move_factor
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    - Classical.choice
+    comparator_config: comparator.json
+  - declaration: TernaryTransfer.Short.move_commute
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    - Classical.choice
+    comparator_config: comparator.json
+  - declaration: TernaryTransfer.Short.prime_path_iff
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    - Classical.choice
+    comparator_config: comparator.json
+  - declaration: TernaryTransfer.Short.fourth_root_cover
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    - Classical.choice
+    comparator_config: comparator.json
+  - declaration: TernaryTransfer.Short.region_iff
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    - Classical.choice
+    comparator_config: comparator.json
+  - declaration: TernaryTransfer.Short.orbit_iff
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    - Classical.choice
+    comparator_config: comparator.json
+  - declaration: TernaryTransfer.Short.strict_cut_obstruction
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    - Classical.choice
+    comparator_config: comparator.json
+  - declaration: TernaryTransfer.Short.axial_pair
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    - Classical.choice
+    comparator_config: comparator.json
+  - declaration: TernaryTransfer.Short.sharp_at_prime
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    - Classical.choice
+    comparator_config: comparator.json
+  - declaration: TernaryTransfer.Short.unbounded_sharp
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    - Classical.choice
+    comparator_config: comparator.json
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6.2 Astra
+    - OpenAI GPT-6.3 Astra
+    framework: OpenAI Codex
+    tool_setup: OpenAI Codex developed and checked the mathematical argument, Lean proofs and exposition with Lean 4 and Mathlib.
+  notes: Ranbaixin directs and maintains this project. GPT-6.2 Astra contributed to the earlier fixed-radius Lean development. GPT-6.3 Astra adapted the proofs to the current toolchain, developed the sharpness results and prepared this standalone project.
+fidelity:
+  divergences: This project addresses fixed-radius paths between representations. It leaves the motivating polygonal-number universality problem open.
+review:
+  status: self-assessed
+  notes: Local Lean checks cover the upper bounds and sharpness proofs. The comparison challenge contains twelve deliberate proof placeholders.
+alignment:
+  namespace: TernaryTransfer.Short
+  statements:
+  - source: README.md, section 1, short_denominator
+    lean: TernaryTransfer.Short.short_denominator
+    module: Solution
+    status: proved
+  - source: README.md, section 1, exact_iff
+    lean: TernaryTransfer.Short.exact_iff
+    module: Solution
+    status: proved
+  - source: README.md, section 2, move_factor
+    lean: TernaryTransfer.Short.move_factor
+    module: Solution
+    status: proved
+  - source: README.md, section 2, move_commute
+    lean: TernaryTransfer.Short.move_commute
+    module: Solution
+    status: proved
+  - source: README.md, section 2, prime_path_iff
+    lean: TernaryTransfer.Short.prime_path_iff
+    module: Solution
+    status: proved
+  - source: README.md, section 3, fourth_root_cover
+    lean: TernaryTransfer.Short.fourth_root_cover
+    module: Solution
+    status: proved
+  - source: README.md, section 3, region_iff
+    lean: TernaryTransfer.Short.region_iff
+    module: Solution
+    status: proved
+  - source: README.md, section 3, orbit_iff
+    lean: TernaryTransfer.Short.orbit_iff
+    module: Solution
+    status: proved
+  - source: README.md, section 4, strict_cut_obstruction
+    lean: TernaryTransfer.Short.strict_cut_obstruction
+    module: Solution
+    status: proved
+  - source: README.md, section 4, axial_pair
+    lean: TernaryTransfer.Short.axial_pair
+    module: Solution
+    status: proved
+  - source: README.md, section 4, sharp_at_prime
+    lean: TernaryTransfer.Short.sharp_at_prime
+    module: Solution
+    status: proved
+  - source: README.md, section 4, unbounded_sharp
+    lean: TernaryTransfer.Short.unbounded_sharp
+    module: Solution
+    status: proved
