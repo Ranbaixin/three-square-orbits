@@ -2,11 +2,12 @@ version: v0.4
 project:
   name: Short prime paths on integral three-square spheres
   description: >-
-    Every integral point of a positive three-square sphere can be reached from
-    a primitive seed by odd prime quaternion steps of product at most the radius,
-    with a common root parameter, an initial unit and a final signed permutation.
-    For squared radius R, the orbit under signed permutations and primes with fourth
-    power at most R needs at most one additional large prime step and a final signed
+    Given a primitive integral seed on a sphere of positive squared radius R,
+    every integral point on that sphere is reachable from that seed by odd prime
+    quaternion steps of product at most the radius, with a common root parameter,
+    an initial unit and a final signed permutation. The orbit of the given seed
+    under signed permutations and primes with fourth power at most R covers all
+    integral points up to one additional large prime step and a final signed
     permutation. A short reduced denominator bound also holds for arbitrary seeds.
     For every prime p congruent to one modulo four, the denominator bound and the
     fourth-root cutoff are simultaneously sharp on the sphere of squared radius p to the fourth.
