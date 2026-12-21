@@ -59,6 +59,15 @@ sources:
   location: Section 3
   relationship: background
   note: Class group actions for squarefree squared radii.
+related_formalizations:
+  - id: PALOMAR-2026-12-15-000003
+    relationship: other
+    note: >-
+      Both projects are motivated by OEIS A160324.
+      The earlier project studies square divisors and
+      transformations that change the squared radius.
+      The present project establishes prime-path and
+      orbit-cover results at a fixed squared radius.
 status:
   scope: Denominator bounds, root-preserving prime paths, the fourth-root orbit cover and its region tests, and simultaneous sharpness for infinitely many squared radii.
   sorry_count: 0
